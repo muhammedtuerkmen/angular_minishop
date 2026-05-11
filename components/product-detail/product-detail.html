@@ -1,0 +1,10 @@
+@if (product()) {
+  <p-card [header]="product()!.title">
+    <img [src]="product()!.imageUrl" [alt]="product()!.title" />
+    <p>{{ product()!.formattedPrice }}</p>
+    <p>{{ product()!.ratingStars }}</p>
+    <p>{{ product()!.category }}</p>
+  </p-card>
+} @else {
+  <p>Lade...</p>
+}

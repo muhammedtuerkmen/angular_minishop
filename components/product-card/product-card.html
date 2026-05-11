@@ -1,0 +1,7 @@
+<p-card [header]="product().shortTitle">
+  <img [src]="product().imageUrl" [alt]="product().title" />
+  <p>{{ product().formattedPrice }}</p>
+  <p>{{ product().ratingStars }}</p>
+  <a [routerLink]="['/product', product().id]">Details</a>
+
+</p-card>
